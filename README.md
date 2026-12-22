@@ -1,3 +1,36 @@
+# Course Advisor - AI Course Recommender
+
+AI web app that recommends CS courses using OpenAI GPT models, grounded on an Excel course catalog.
+
+Group project, Computer Science Technology, Chiang Mai University, 4-person team, Oct 2025.
+
+Original repository by [Eakkapoom-Name](https://github.com/Eakkapoom-Name).
+
+## My part (Jakkarin Haisok)
+
+- UX design and frontend debugging
+- Connected the Streamlit frontend to the backend
+
+## Tech stack
+
+- App: Python, Streamlit
+- LLM: OpenAI GPT models through LiteLLM, with function calling
+- Retrieval: FAISS, sentence-transformers, RapidFuzz
+- Data: pandas and openpyxl, reading `cs_coursedata.xlsx`
+
+## How to run
+
+You need Python 3 and an OpenAI API key.
+
+1. Create the virtual environment, install dependencies and create `.env`: `bash setup.bash`
+2. Edit `.env` and set `OPENAI_API_KEY`. `MODEL` and `EMBED_MODEL` already have defaults.
+3. Activate the environment: `source .venv/bin/activate`
+4. Start the app: `streamlit run app.py`
+
+---
+
+The original team README follows.
+
 # 🎓 Course Advisor
 
 Course Advisor is an AI assistant that helps Computer Science students discover and plan courses. It centralizes curriculum knowledge and answers planning questions so students can make confident, up‑to‑date decisions.
