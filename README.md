@@ -8,8 +8,7 @@ Original repository by [Eakkapoom-Name](https://github.com/Eakkapoom-Name).
 
 ## My part (Jakkarin Haisok)
 
-- UX design and frontend debugging
-- Connected the Streamlit frontend to the backend
+- Compiled the CS course catalog into cs_coursedata.xlsx, the dataset the RAG pipeline searches
 
 ## Tech stack
 
